@@ -1,11 +1,13 @@
-import React from 'react'
+import React from "react";
+import { Logo, Slogo } from "./components/index.js";
 
 const App = () => {
   return (
     <div>
-      <h2 className='bg-red-400 '>hello , i am for react logo testing.</h2>
+      <Logo />
+      {/* <Slogo /> */}
     </div>
-  )
-}
+  );
+};
 
-export default App
+export default App;
