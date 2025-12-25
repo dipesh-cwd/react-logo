@@ -1,11 +1,13 @@
 import React from "react";
-import { Logo, Slogo } from "./components/index.js";
+import { Logo, Slogo, Sslogo, Ssslogo } from "./components/index.js";
 
 const App = () => {
   return (
     <div>
-      <Logo />
+      {/* <Logo /> */}
       {/* <Slogo /> */}
+      {/* <Sslogo /> */}
+      <Ssslogo />
     </div>
   );
 };
